@@ -1,0 +1,24 @@
+
+# Dataset wajah pribadi
+dataset/
+
+# Model hasil training
+model/
+
+# Data mahasiswa dan absensi
+mahasiswa.csv
+absensi.csv
+
+# File hasil laporan
+laporan_absensi.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# File konfigurasi lokal
+.env
